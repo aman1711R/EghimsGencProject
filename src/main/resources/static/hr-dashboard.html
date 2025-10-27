@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>InsurX - HR Dashboard</title>
+<link
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+	rel="stylesheet">
+<link
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+	rel="stylesheet">
+<style>
+body {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	background-color: #f8f9fa;
+}
+
+.main-content {
+	flex-grow: 1;
+	padding: 20px 0;
+}
+
+.bg-insurx-navy {
+	background-color: #001f3f !important;
+}
+
+.text-insurx-navy {
+	color: #001f3f !important;
+}
+
+.card-header {
+	background-color: #e9ecef;
+	font-weight: bold;
+}
+
+.table-responsive {
+	max-height: 400px;
+	overflow-y: auto;
+}
+</style>
+</head>
+<body>
+
+	<nav class="navbar navbar-expand-lg navbar-dark bg-insurx-navy">
+		<div class="container-fluid container">
+			<a class="navbar-brand fw-bold" href="#" id="nav-dashboard">InsurX
+				HR Panel</a>
+			<button class="navbar-toggler" type="button"
+				data-bs-toggle="collapse" data-bs-target="#navbarNav"
+				aria-controls="navbarNav" aria-expanded="false"
+				aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav ms-auto">
+				<li class="nav-item"><a class="nav-link active" href="#"
+						id="nav-home-link">Home</a></li>
+					<li class="nav-item"><a class="nav-link" href="#"
+						id="nav-policies-link">Policy</a></li>
+					<li class="nav-item"><a class="nav-link" href="#"
+						id="nav-organizations-link">Organization</a></li>
+					<li class="nav-item"><a class="nav-link" href="#"
+						id="nav-claims-link">Claims</a></li>
+					<li class="nav-item"><a class="nav-link" href="#"
+						id="nav-reports-link">Reports</a></li>
+					<li class="nav-item dropdown ms-2"><a
+						class="nav-link dropdown-toggle btn btn-outline-light text-white"
+						href="#" id="universalLoginDropdown" role="button"
+						data-bs-toggle="dropdown" aria-expanded="false"> <i
+							class="fa fa-user-circle"></i> HR Actions
+					</a>
+						<ul class="dropdown-menu dropdown-menu-end"
+							aria-labelledby="universalLoginDropdown">
+							<li><a class="dropdown-item text-danger" href="#"
+								id="action-logout">Log Out</a></li>
+						</ul></li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<main class="main-content container">
+
+		<section id="dashboard-view">
+			<h1 class="text-center mb-4 text-insurx-navy">HR Dashboard -
+				Employee & Enrollment Data</h1>
+
+			<div class="row">
+				<div class="col-md-6 mb-4">
+					<div class="card h-100">
+						<div class="card-header text-insurx-navy">
+							<i class="fa fa-users me-2"></i> Employee Records View
+						</div>
+						<div class="card-body">
+							<button class="btn btn-primary mb-3" id="get-all-employees-btn">
+								<i class="fa fa-list-ul me-2"></i> View All Employees
+							</button>
+
+							<div class="input-group mb-3">
+								<input type="text" class="form-control" id="employee-id-search"
+									placeholder="Enter Employee ID">
+								<button class="btn btn-secondary" type="button"
+									id="get-employee-by-id-btn">Search by ID</button>
+							</div>
+
+							<div class="table-responsive">
+								<table class="table table-sm table-striped">
+									<thead>
+										<tr>
+											<th>ID</th>
+											<th>Name</th>
+											<th>Email</th>
+											<th>Phone</th>
+											<th>Address</th>
+											<th>Designation</th>
+										</tr>
+									</thead>
+									<tbody id="employee-data-body">
+										<tr>
+											<td colspan="4" class="text-center">Search results will
+												appear here.</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-6 mb-4">
+					<div class="card h-100">
+						<div class="card-header text-insurx-navy">
+							<i class="fa fa-file-contract me-2"></i> Enrollment & Premium
+							View
+						</div>
+						<div class="card-body">
+							<button class="btn btn-primary mb-3" id="get-all-enrollments-btn">
+								<i class="fa fa-list-ul me-2"></i> View All Enrollments
+							</button>
+
+							<div class="input-group mb-3">
+								<input type="text" class="form-control"
+									id="enrollment-id-search" placeholder="Enter Enrollment ID">
+								<button class="btn btn-secondary" type="button"
+									id="get-enrollment-by-id-btn">Search by ID</button>
+								<button class="btn btn-info" type="button"
+									id="check-premium-btn">Check Premium</button>
+							</div>
+							<div id="premium-check-output" class="mb-3 text-success fw-bold"></div>
+
+							<div class="table-responsive">
+								<table class="table table-sm table-striped">
+									<thead>
+										<tr>
+											<th>Enrollment ID</th>
+											<th>Emp ID</th>
+											<th>Policy</th>
+											<th>Status</th>
+										</tr>
+									</thead>
+									<tbody id="enrollment-data-body">
+										<tr>
+											<td colspan="4" class="text-center">Search results will
+												appear here.</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="policy-view" class="d-none">
+			<h2 class="text-insurx-navy mb-4">Policy View</h2>
+			<div class="card">
+				<div class="card-body">
+					<p class="text-muted">HR can view all active policies, but
+						cannot create, update, or delete them.</p>
+					<button class="btn btn-info mb-3 w-50" id="get-all-policies-btn">
+						<i class="fa fa-table me-2"></i> View All Policies
+					</button>
+
+					<div class="table-responsive mt-3">
+						<table class="table table-sm table-striped">
+							<thead>
+								<tr>
+									<th>ID</th>
+									<th>Name</th>
+									<th>Type</th>
+									<th>Coverage Amount</th>
+									<th>Base Premium</th>
+								</tr>
+							</thead>
+							<tbody id="all-policies-body">
+								<tr>
+									<td colspan="5" class="text-center">Click "View All
+										Policies" to see data.</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="organization-view" class="d-none">
+			<h2 class="text-insurx-navy mb-4">Organization View</h2>
+			<div class="card">
+				<div class="card-body">
+					<p class="text-muted">HR can view all registered organizations,
+						but cannot modify them.</p>
+					<button class="btn btn-info mb-3 w-50"
+						id="get-all-organizations-btn">
+						<i class="fa fa-building me-2"></i> View All Organizations
+					</button>
+
+					<div class="table-responsive mt-3">
+						<table class="table table-sm table-striped">
+							<thead>
+								<tr>
+									<th>ID</th>
+									<th>Name</th>
+									<th>Contact</th>
+									<th>Email</th>
+								</tr>
+							</thead>
+							<tbody id="all-organizations-body">
+								<tr>
+									<td colspan="4" class="text-center">Click "View All
+										Organizations" to see data.</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="claims-view" class="d-none">
+			<h2 class="text-insurx-navy mb-4">Claims View</h2>
+			<div class="card">
+				<div class="card-body">
+					<p class="text-muted">HR can view details of submitted claims
+						and list all claims.</p>
+
+					<h5 class="mt-4">Claims Search</h5>
+					<div class="input-group mb-3">
+						<input type="text" class="form-control" id="hr-claim-id-search"
+							placeholder="Enter Claim ID">
+						<button class="btn btn-secondary" type="button"
+							id="hr-get-claim-details-btn">Get Details</button>
+					</div>
+
+					<div id="hr-claim-details-output" class="mb-3 border p-3 rounded">
+						<p class="text-center text-muted">Claim details will appear
+							here.</p>
+					</div>
+
+					<hr class="my-4">
+
+					<h5 class="text-insurx-navy mb-3">All Submitted Claims</h5>
+					<button class="btn btn-primary mb-3" id="hr-list-all-claims-btn">
+						<i class="fa fa-list me-2"></i> List All Claims
+					</button>
+
+					<div class="table-responsive">
+						<table class="table table-sm table-striped">
+							<thead>
+								<tr>
+								<th>ID</th>
+								<th>Employee Name</th>
+									<th>Enrollment ID</th>
+									<th>Policy ID</th>
+									<th>Reason</th>
+									<th>Amount</th>
+									<th>Date</th>
+									<th>Status</th>
+								</tr>
+							</thead>
+							<tbody id="all-claims-hr-body">
+								<tr>
+									<td colspan="5" class="text-center">Click "List All
+										Claims" to view all data.</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="reports-view" class="d-none">
+			<h2 class="text-insurx-navy mb-4">Report Generation</h2>
+			<div class="card">
+				<div class="card-body">
+					<h5 class="text-insurx-navy">Generate Reports</h5>
+					<div class="d-flex flex-wrap gap-2 mb-4">
+						<button class="btn btn-success" id="generate-employee-report-btn">
+							<i class="fa fa-users me-2"></i> Generate Employee Report
+						</button>
+						<button class="btn btn-success" id="generate-policy-report-btn">
+							<i class="fa fa-file-alt me-2"></i> Generate Policy Report
+						</button>
+					</div>
+
+					<h5 class="text-insurx-navy mt-4">Report Output</h5>
+					<div id="report-output-area"
+						class="alert alert-light border table-responsive">
+						<p class="text-muted text-center">Generated report data will
+							appear here.</p>
+						<table class="table table-sm table-striped d-none"
+							id="report-table">
+							<thead></thead>
+							<tbody></tbody>
+						</table>
+					</div>
+
+					<div class="d-flex gap-2 mt-3">
+						<button class="btn btn-primary" id="export-csv-btn" disabled>
+							<i class="fa fa-file-export me-2"></i> Export CSV
+						</button>
+						<button class="btn btn-danger" id="export-pdf-btn" disabled>
+							<i class="fa fa-file-pdf me-2"></i> Export PDF
+						</button>
+					</div>
+				</div>
+			</div>
+		</section>
+
+	</main>
+
+	<footer class="footer mt-auto py-3 bg-dark">
+		<div class="container text-center">
+			<span class="text-light">&copy; <span id="current-year"></span>
+				InsurX | HR System.
+			</span>
+		</div>
+	</footer>
+
+	<script
+		src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="hr-dashboard.js"></script>
+
+	<script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+      <!-- SweetAlert2 CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

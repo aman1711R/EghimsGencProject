@@ -1,0 +1,391 @@
+2025-10-27T09:44:46.668+05:30  INFO 23664 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Starting EghimsApplication using Java 21.0.7 with PID 23664 (C:\Users\2442600\eclipse-workspace\EGHIMS\target\classes started by 2442600 in C:\Users\2442600\eclipse-workspace\EGHIMS)
+2025-10-27T09:44:46.676+05:30 DEBUG 23664 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-27T09:44:46.677+05:30  INFO 23664 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : No active profile set, falling back to 1 default profile: "default"
+2025-10-27T09:44:46.748+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\2442600\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.7.0.25.01\ojdbc11-23.7.0.25.01.jar referenced one or more files that do not exist: file:/C:/Users/2442600/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.7.0.25.01/oraclepki.jar
+2025-10-27T09:44:46.748+05:30  INFO 23664 --- [EGHIMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-27T09:44:46.748+05:30  INFO 23664 --- [EGHIMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-27T09:44:47.609+05:30  INFO 23664 --- [EGHIMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-27T09:44:47.694+05:30  INFO 23664 --- [EGHIMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 74 ms. Found 5 JPA repository interfaces.
+2025-10-27T09:44:48.282+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2025-10-27T09:44:48.299+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-27T09:44:48.299+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-27T09:44:48.353+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-27T09:44:48.353+05:30  INFO 23664 --- [EGHIMS] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1604 ms
+2025-10-27T09:44:48.570+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-27T09:44:48.655+05:30  INFO 23664 --- [EGHIMS] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-27T09:44:48.707+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-27T09:44:49.084+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-27T09:44:49.119+05:30  INFO 23664 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-27T09:44:49.649+05:30  INFO 23664 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6cf20288
+2025-10-27T09:44:49.651+05:30  INFO 23664 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-27T09:44:49.803+05:30  INFO 23664 --- [EGHIMS] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-27T09:44:51.091+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-27T09:44:51.457+05:30  INFO 23664 --- [EGHIMS] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-27T09:44:52.113+05:30  WARN 23664 --- [EGHIMS] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-27T09:44:52.170+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-10-27T09:44:52.686+05:30  WARN 23664 --- [EGHIMS] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-10-27T09:44:52.861+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-27T09:44:52.907+05:30  INFO 23664 --- [EGHIMS] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2025-10-27T09:44:52.913+05:30  INFO 23664 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Started EghimsApplication in 6.697 seconds (process running for 7.61)
+2025-10-27T09:45:44.550+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-27T09:45:44.550+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-27T09:45:44.550+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-10-27T09:45:45.335+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.o.OrganizationController           : Get all organizations request by role: null
+2025-10-27T09:45:45.335+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:45:45.942+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.o.OrganizationController           : Total organizations retrieved: 4
+2025-10-27T09:45:57.880+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.eghims.employee.EmployeeController   : Login attempt for email: admin@insurx.com
+2025-10-27T09:45:57.880+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.employee.EmployeeService   : Attempting login for email: admin@insurx.com
+2025-10-27T09:45:57.880+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.employee.EmployeeService   : Admin login successful.
+2025-10-27T09:45:57.882+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.eghims.employee.EmployeeController   : Login successful. New session created for Employee ID: 1
+2025-10-27T09:45:59.764+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.eghims.employee.EmployeeController   : Request to fetch all employees received from user with Role: ADMIN
+2025-10-27T09:45:59.764+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.genc.eghims.employee.EmployeeService   : Fetching all employee details.
+2025-10-27T09:45:59.826+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.eghims.employee.EmployeeController   : Successfully fetched 12 employee records.
+2025-10-27T09:46:11.807+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:46:11.807+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:46:11.831+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-1] com.genc.eghims.policy.PolicyService     : Total policies found: 4
+2025-10-27T09:46:11.831+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 4
+2025-10-27T09:46:51.526+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.genc.eghims.policy.PolicyController    : Update policy request for ID: 1 by role: ADMIN
+2025-10-27T09:46:51.526+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] com.genc.eghims.policy.PolicyService     : Updating policy with ID: 1
+2025-10-27T09:46:51.664+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] com.genc.eghims.policy.PolicyService     : Policy updated with ID: 1
+2025-10-27T09:46:51.664+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.genc.eghims.policy.PolicyController    : Policy updated successfully for ID: 1
+2025-10-27T09:46:51.685+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:46:51.691+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:46:51.706+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-6] com.genc.eghims.policy.PolicyService     : Total policies found: 4
+2025-10-27T09:46:51.706+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 4
+2025-10-27T09:48:00.788+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.policy.PolicyController    : Update policy request for ID: 2 by role: ADMIN
+2025-10-27T09:48:00.788+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] com.genc.eghims.policy.PolicyService     : Updating policy with ID: 2
+2025-10-27T09:48:00.803+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] com.genc.eghims.policy.PolicyService     : Policy updated with ID: 2
+2025-10-27T09:48:00.803+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.policy.PolicyController    : Policy updated successfully for ID: 2
+2025-10-27T09:48:00.824+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:48:00.824+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:48:00.832+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-8] com.genc.eghims.policy.PolicyService     : Total policies found: 4
+2025-10-27T09:48:00.832+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 4
+2025-10-27T09:48:55.882+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.genc.eghims.policy.PolicyController    : Update policy request for ID: 5 by role: ADMIN
+2025-10-27T09:48:55.882+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] com.genc.eghims.policy.PolicyService     : Updating policy with ID: 5
+2025-10-27T09:48:55.914+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] com.genc.eghims.policy.PolicyService     : Policy updated with ID: 5
+2025-10-27T09:48:55.914+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.genc.eghims.policy.PolicyController    : Policy updated successfully for ID: 5
+2025-10-27T09:48:55.939+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:48:55.939+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:48:55.959+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-7] com.genc.eghims.policy.PolicyService     : Total policies found: 4
+2025-10-27T09:48:55.962+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 4
+2025-10-27T09:49:55.432+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.genc.eghims.policy.PolicyController    : Create policy request received. Role: ADMIN
+2025-10-27T09:49:55.432+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] com.genc.eghims.policy.PolicyService     : Creating policy: Base II
+2025-10-27T09:49:55.480+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] com.genc.eghims.policy.PolicyService     : Policy created with ID: 10
+2025-10-27T09:49:55.480+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.genc.eghims.policy.PolicyController    : Policy created successfully with ID: 10
+2025-10-27T09:49:55.504+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:49:55.506+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:49:55.516+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-1] com.genc.eghims.policy.PolicyService     : Total policies found: 5
+2025-10-27T09:49:55.516+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 5
+2025-10-27T09:50:03.063+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.genc.eghims.policy.PolicyController    : Delete policy request for ID: 8 by role: ADMIN
+2025-10-27T09:50:03.063+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] com.genc.eghims.policy.PolicyService     : Deleting policy with ID: 8
+2025-10-27T09:50:03.559+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] com.genc.eghims.policy.PolicyService     : Policy deleted with ID: 8
+2025-10-27T09:50:03.559+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.genc.eghims.policy.PolicyController    : Policy deleted successfully for ID: 8
+2025-10-27T09:50:03.590+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:50:03.590+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:50:03.604+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-5] com.genc.eghims.policy.PolicyService     : Total policies found: 4
+2025-10-27T09:50:03.604+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 4
+2025-10-27T09:50:39.944+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.genc.eghims.policy.PolicyController    : Create policy request received. Role: ADMIN
+2025-10-27T09:50:39.946+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] com.genc.eghims.policy.PolicyService     : Creating policy: Normal II
+2025-10-27T09:50:39.961+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] com.genc.eghims.policy.PolicyService     : Policy created with ID: 11
+2025-10-27T09:50:39.961+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.genc.eghims.policy.PolicyController    : Policy created successfully with ID: 11
+2025-10-27T09:50:39.974+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-2] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:50:39.974+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-2] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:50:39.987+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-2] com.genc.eghims.policy.PolicyService     : Total policies found: 5
+2025-10-27T09:50:39.987+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-2] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 5
+2025-10-27T09:51:21.829+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.policy.PolicyController    : Create policy request received. Role: ADMIN
+2025-10-27T09:51:21.829+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] com.genc.eghims.policy.PolicyService     : Creating policy: Advanced II
+2025-10-27T09:51:21.847+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] com.genc.eghims.policy.PolicyService     : Policy created with ID: 12
+2025-10-27T09:51:21.847+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.policy.PolicyController    : Policy created successfully with ID: 12
+2025-10-27T09:51:21.873+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:51:21.873+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:51:21.882+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-8] com.genc.eghims.policy.PolicyService     : Total policies found: 6
+2025-10-27T09:51:21.882+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 6
+2025-10-27T09:51:26.652+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.eghims.employee.EmployeeController   : Session successfully invalidated for Employee ID: 1
+2025-10-27T09:51:28.333+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.g.e.o.OrganizationController           : Get all organizations request by role: null
+2025-10-27T09:51:28.333+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:51:28.350+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.g.e.o.OrganizationController           : Total organizations retrieved: 4
+2025-10-27T09:51:35.603+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.eghims.employee.EmployeeController   : Login attempt for email: vinay@gmail.com
+2025-10-27T09:51:35.603+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.genc.eghims.employee.EmployeeService   : Attempting login for email: vinay@gmail.com
+2025-10-27T09:51:35.643+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.genc.eghims.employee.EmployeeService   : Encoding password for comparison for email: vinay@gmail.com
+2025-10-27T09:51:35.643+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.genc.eghims.employee.EmployeeService   : Employee login successful for ID: 22
+2025-10-27T09:51:35.643+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.eghims.employee.EmployeeController   : Login successful. New session created for Employee ID: 22
+2025-10-27T09:51:35.816+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:51:35.818+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:51:35.819+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.eghims.employee.EmployeeController   : Request to fetch employee ID: 22 by user ID: 22 with Role: EMPLOYEE
+2025-10-27T09:51:35.819+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.employee.EmployeeService   : Fetching employee details for ID: 22
+2025-10-27T09:51:35.824+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.genc.eghims.claims.ClaimsController    : Fetching claim history.
+2025-10-27T09:51:35.824+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-7] com.genc.eghims.claims.ClaimsService     : Fetching all claims.
+2025-10-27T09:51:35.826+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.e.enrollment.EnrollmentController    : Fetching enrolled policies for employeeId: 22 by role: EMPLOYEE
+2025-10-27T09:51:35.827+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.eghims.enrollment.EnrollmentService  : Fetching enrolled policies for employee ID: 22
+2025-10-27T09:51:35.834+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-8] com.genc.eghims.policy.PolicyService     : Total policies found: 6
+2025-10-27T09:51:35.835+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 6
+2025-10-27T09:51:35.835+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.eghims.employee.EmployeeController   : Employee details fetched for ID: 22
+2025-10-27T09:51:35.862+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.genc.eghims.claims.ClaimsController    : Total claims retrieved: 6
+2025-10-27T09:51:35.866+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.eghims.enrollment.EnrollmentService  : Total policies found: 4
+2025-10-27T09:51:35.866+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.e.enrollment.EnrollmentController    : Total enrolled policies retrieved: 4
+2025-10-27T09:51:46.661+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorController      : Calculating premium for enrollmentId: 31
+2025-10-27T09:51:46.662+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorController      : Session details - Role: EMPLOYEE, EmployeeId: 22
+2025-10-27T09:51:46.662+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.eghims.enrollment.EnrollmentService  : Fetching enrolled policies for employee ID: 22
+2025-10-27T09:51:46.680+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.eghims.enrollment.EnrollmentService  : Total policies found: 4
+2025-10-27T09:51:46.696+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorService         : Calculating premium for policy type: INDIVIDUAL, base amount: 800.0, DOB: 2002-02-11
+2025-10-27T09:51:46.696+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorService         : Calculated age: 23
+2025-10-27T09:51:46.696+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorService         : Age < 30, premium calculation: (800.0 * 0.5) + 500 = 900.0
+2025-10-27T09:51:46.696+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorService         : Policy type INDIVIDUAL, adding 750 to premium. New premium: 1650.0
+2025-10-27T09:51:46.696+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorService         : Final calculated premium: 1650.0
+2025-10-27T09:51:46.696+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.c.PremiumCalculatorController      : Premium calculated for enrollmentId 31: 1650.0
+2025-10-27T09:51:53.810+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorController      : Calculating premium for enrollmentId: 36
+2025-10-27T09:51:53.812+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorController      : Session details - Role: EMPLOYEE, EmployeeId: 22
+2025-10-27T09:51:53.812+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.eghims.enrollment.EnrollmentService  : Fetching enrolled policies for employee ID: 22
+2025-10-27T09:51:53.830+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.eghims.enrollment.EnrollmentService  : Total policies found: 4
+2025-10-27T09:51:53.830+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorService         : Calculating premium for policy type: INDIVIDUAL, base amount: 500.0, DOB: 2002-02-11
+2025-10-27T09:51:53.830+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorService         : Calculated age: 23
+2025-10-27T09:51:53.830+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorService         : Age < 30, premium calculation: (500.0 * 0.5) + 500 = 750.0
+2025-10-27T09:51:53.830+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorService         : Policy type INDIVIDUAL, adding 750 to premium. New premium: 1500.0
+2025-10-27T09:51:53.830+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorService         : Final calculated premium: 1500.0
+2025-10-27T09:51:53.830+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.c.PremiumCalculatorController      : Premium calculated for enrollmentId 36: 1500.0
+2025-10-27T09:52:06.540+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.g.eghims.employee.EmployeeController   : Session successfully invalidated for Employee ID: 22
+2025-10-27T09:52:07.870+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.e.o.OrganizationController           : Get all organizations request by role: null
+2025-10-27T09:52:07.871+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:52:07.882+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.e.o.OrganizationController           : Total organizations retrieved: 4
+2025-10-27T09:52:22.201+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.eghims.employee.EmployeeController   : Login attempt for email: admin@insurx.com
+2025-10-27T09:52:22.201+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.employee.EmployeeService   : Attempting login for email: admin@insurx.com
+2025-10-27T09:52:22.201+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.employee.EmployeeService   : Admin login successful.
+2025-10-27T09:52:22.201+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.eghims.employee.EmployeeController   : Login successful. New session created for Employee ID: 1
+2025-10-27T09:52:25.771+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.o.OrganizationController           : Get all organizations request by role: ADMIN
+2025-10-27T09:52:25.771+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:52:25.783+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.o.OrganizationController           : Total organizations retrieved: 4
+2025-10-27T09:53:02.809+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Update organization request for ID: 5 by role: ADMIN
+2025-10-27T09:53:02.809+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.organization.OrganizationService   : Attempting to update organization with ID: 5
+2025-10-27T09:53:02.861+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.organization.OrganizationService   : Organization with ID 5 updated successfully.
+2025-10-27T09:53:02.861+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Organization updated successfully for ID: 5
+2025-10-27T09:53:02.892+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.g.e.o.OrganizationController           : Get all organizations request by role: ADMIN
+2025-10-27T09:53:02.892+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:53:02.900+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.g.e.o.OrganizationController           : Total organizations retrieved: 4
+2025-10-27T09:55:04.843+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.o.OrganizationController           : Update organization request for ID: 10 by role: ADMIN
+2025-10-27T09:55:04.843+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.organization.OrganizationService   : Attempting to update organization with ID: 10
+2025-10-27T09:55:04.881+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.organization.OrganizationService   : Organization with ID 10 updated successfully.
+2025-10-27T09:55:04.881+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.o.OrganizationController           : Organization updated successfully for ID: 10
+2025-10-27T09:55:04.899+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.e.o.OrganizationController           : Get all organizations request by role: ADMIN
+2025-10-27T09:55:04.900+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:55:04.915+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-10] c.g.e.o.OrganizationController           : Total organizations retrieved: 4
+2025-10-27T09:55:28.944+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.g.e.o.OrganizationController           : Update organization request for ID: 12 by role: ADMIN
+2025-10-27T09:55:28.944+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.g.e.organization.OrganizationService   : Attempting to update organization with ID: 12
+2025-10-27T09:55:28.970+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.g.e.organization.OrganizationService   : Organization with ID 12 updated successfully.
+2025-10-27T09:55:28.971+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-7] c.g.e.o.OrganizationController           : Organization updated successfully for ID: 12
+2025-10-27T09:55:28.988+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.o.OrganizationController           : Get all organizations request by role: ADMIN
+2025-10-27T09:55:28.989+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:55:28.998+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-9] c.g.e.o.OrganizationController           : Total organizations retrieved: 4
+2025-10-27T09:56:14.574+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.o.OrganizationController           : Create organization request received. Role: ADMIN
+2025-10-27T09:56:14.574+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.organization.OrganizationService   : Creating new organization: Google
+2025-10-27T09:56:14.591+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.organization.OrganizationService   : Organization created successfully with ID: 13
+2025-10-27T09:56:14.591+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-1] c.g.e.o.OrganizationController           : Organization created successfully with ID: 13
+2025-10-27T09:56:14.612+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.g.e.o.OrganizationController           : Get all organizations request by role: ADMIN
+2025-10-27T09:56:14.612+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:56:14.624+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-4] c.g.e.o.OrganizationController           : Total organizations retrieved: 5
+2025-10-27T09:56:58.375+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Create organization request received. Role: ADMIN
+2025-10-27T09:56:58.375+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.organization.OrganizationService   : Creating new organization: Amazon
+2025-10-27T09:56:58.392+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.organization.OrganizationService   : Organization created successfully with ID: 14
+2025-10-27T09:56:58.392+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Organization created successfully with ID: 14
+2025-10-27T09:56:58.404+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.g.e.o.OrganizationController           : Get all organizations request by role: ADMIN
+2025-10-27T09:56:58.404+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:56:58.409+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-6] c.g.e.o.OrganizationController           : Total organizations retrieved: 6
+2025-10-27T09:57:45.166+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-2] c.g.e.o.OrganizationController           : Create organization request received. Role: ADMIN
+2025-10-27T09:57:45.166+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-2] c.g.e.organization.OrganizationService   : Creating new organization: Spotify
+2025-10-27T09:57:45.175+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-2] c.g.e.organization.OrganizationService   : Organization created successfully with ID: 15
+2025-10-27T09:57:45.175+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-2] c.g.e.o.OrganizationController           : Organization created successfully with ID: 15
+2025-10-27T09:57:45.196+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.e.o.OrganizationController           : Get all organizations request by role: ADMIN
+2025-10-27T09:57:45.196+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T09:57:45.206+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-8] c.g.e.o.OrganizationController           : Total organizations retrieved: 7
+2025-10-27T09:57:58.773+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.policy.PolicyController    : Fetching all policies.
+2025-10-27T09:57:58.773+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] com.genc.eghims.policy.PolicyService     : Fetching all policies
+2025-10-27T09:57:58.782+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-3] com.genc.eghims.policy.PolicyService     : Total policies found: 6
+2025-10-27T09:57:58.782+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.genc.eghims.policy.PolicyController    : Total policies retrieved: 6
+2025-10-27T10:45:25.116+05:30  WARN 23664 --- [EGHIMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m4s510ms765µs900ns).
+2025-10-27T11:02:11.762+05:30 ERROR 23664 --- [EGHIMS] [http-nio-8083-exec-7] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because the return value of "jakarta.servlet.http.HttpSession.getAttribute(String)" is null] with root cause
+
+java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because the return value of "jakarta.servlet.http.HttpSession.getAttribute(String)" is null
+	at com.genc.eghims.employee.EmployeeController.logout(EmployeeController.java:168) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2025-10-27T11:02:13.342+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Get all organizations request by role: null
+2025-10-27T11:02:13.344+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T11:02:13.418+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Total organizations retrieved: 7
+2025-10-27T11:02:19.046+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.o.OrganizationController           : Get all organizations request by role: null
+2025-10-27T11:02:19.048+05:30 DEBUG 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T11:02:19.062+05:30  INFO 23664 --- [EGHIMS] [http-nio-8083-exec-3] c.g.e.o.OrganizationController           : Total organizations retrieved: 7
+2025-10-27T11:18:12.951+05:30  WARN 23664 --- [EGHIMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m47s531ms175µs600ns).
+2025-10-27T11:32:57.217+05:30  INFO 23664 --- [EGHIMS] [RMI TCP Connection(98)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-10-27T11:32:57.221+05:30  INFO 23664 --- [EGHIMS] [RMI TCP Connection(98)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-27T11:32:57.242+05:30  INFO 23664 --- [EGHIMS] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-27T11:32:57.250+05:30  INFO 23664 --- [EGHIMS] [RMI TCP Connection(98)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-27T11:32:57.255+05:30  INFO 23664 --- [EGHIMS] [RMI TCP Connection(98)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-27T11:32:57.260+05:30  INFO 23664 --- [EGHIMS] [RMI TCP Connection(98)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-10-27T11:33:11.776+05:30  INFO 3484 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Starting EghimsApplication using Java 21.0.7 with PID 3484 (C:\Users\2442600\eclipse-workspace\EGHIMS\target\classes started by 2442600 in C:\Users\2442600\eclipse-workspace\EGHIMS)
+2025-10-27T11:33:11.777+05:30 DEBUG 3484 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-27T11:33:11.778+05:30  INFO 3484 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : No active profile set, falling back to 1 default profile: "default"
+2025-10-27T11:33:11.839+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\2442600\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.7.0.25.01\ojdbc11-23.7.0.25.01.jar referenced one or more files that do not exist: file:/C:/Users/2442600/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.7.0.25.01/oraclepki.jar
+2025-10-27T11:33:11.840+05:30  INFO 3484 --- [EGHIMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-27T11:33:11.840+05:30  INFO 3484 --- [EGHIMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-27T11:33:14.122+05:30  INFO 3484 --- [EGHIMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-27T11:33:14.232+05:30  INFO 3484 --- [EGHIMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 101 ms. Found 5 JPA repository interfaces.
+2025-10-27T11:33:14.774+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2025-10-27T11:33:14.788+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-27T11:33:14.789+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-27T11:33:14.843+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-27T11:33:14.843+05:30  INFO 3484 --- [EGHIMS] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3003 ms
+2025-10-27T11:33:15.014+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-27T11:33:15.094+05:30  INFO 3484 --- [EGHIMS] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-27T11:33:15.142+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-27T11:33:15.498+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-27T11:33:15.533+05:30  INFO 3484 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-27T11:33:16.118+05:30  INFO 3484 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@70e64cfe
+2025-10-27T11:33:16.120+05:30  INFO 3484 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-27T11:33:16.273+05:30  INFO 3484 --- [EGHIMS] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-27T11:33:17.451+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-27T11:33:17.593+05:30  INFO 3484 --- [EGHIMS] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-27T11:33:17.930+05:30  WARN 3484 --- [EGHIMS] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-27T11:33:17.954+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-10-27T11:33:18.164+05:30  WARN 3484 --- [EGHIMS] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-10-27T11:33:18.327+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-27T11:33:18.516+05:30  INFO 3484 --- [EGHIMS] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2025-10-27T11:33:18.529+05:30  INFO 3484 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Started EghimsApplication in 7.388 seconds (process running for 8.659)
+2025-10-27T12:24:30.968+05:30  WARN 3484 --- [EGHIMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=39m14s600ms830µs).
+2025-10-27T14:03:19.124+05:30  WARN 3484 --- [EGHIMS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h25m17s958ms874µs300ns).
+2025-10-27T14:23:49.394+05:30  INFO 24040 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Starting EghimsApplication using Java 21.0.7 with PID 24040 (C:\Users\2442600\eclipse-workspace\EGHIMS\target\classes started by 2442600 in C:\Users\2442600\eclipse-workspace\EGHIMS)
+2025-10-27T14:23:49.395+05:30 DEBUG 24040 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-27T14:23:49.397+05:30  INFO 24040 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : No active profile set, falling back to 1 default profile: "default"
+2025-10-27T14:23:49.458+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.s.b.devtools.restart.ChangeableUrls    : The Class-Path manifest attribute in C:\Users\2442600\.m2\repository\com\oracle\database\jdbc\ojdbc11\23.7.0.25.01\ojdbc11-23.7.0.25.01.jar referenced one or more files that do not exist: file:/C:/Users/2442600/.m2/repository/com/oracle/database/jdbc/ojdbc11/23.7.0.25.01/oraclepki.jar
+2025-10-27T14:23:49.458+05:30  INFO 24040 --- [EGHIMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-10-27T14:23:49.458+05:30  INFO 24040 --- [EGHIMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-10-27T14:23:51.722+05:30  INFO 24040 --- [EGHIMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-27T14:23:51.801+05:30  INFO 24040 --- [EGHIMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 67 ms. Found 5 JPA repository interfaces.
+2025-10-27T14:23:52.461+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2025-10-27T14:23:52.486+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-10-27T14:23:52.487+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-10-27T14:23:52.587+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-10-27T14:23:52.587+05:30  INFO 24040 --- [EGHIMS] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3128 ms
+2025-10-27T14:23:52.736+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-27T14:23:52.849+05:30  INFO 24040 --- [EGHIMS] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-27T14:23:52.919+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-27T14:23:53.544+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-27T14:23:53.592+05:30  INFO 24040 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-27T14:23:54.207+05:30  INFO 24040 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64692a16
+2025-10-27T14:23:54.209+05:30  INFO 24040 --- [EGHIMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-27T14:23:54.383+05:30  INFO 24040 --- [EGHIMS] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-27T14:23:56.931+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-27T14:23:57.347+05:30  INFO 24040 --- [EGHIMS] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-27T14:23:58.511+05:30  WARN 24040 --- [EGHIMS] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-27T14:23:58.611+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-10-27T14:23:59.303+05:30  WARN 24040 --- [EGHIMS] [restartedMain] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-10-27T14:23:59.529+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-10-27T14:23:59.691+05:30  INFO 24040 --- [EGHIMS] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2025-10-27T14:23:59.701+05:30  INFO 24040 --- [EGHIMS] [restartedMain] com.genc.eghims.EghimsApplication        : Started EghimsApplication in 10.888 seconds (process running for 12.451)
+2025-10-27T14:24:55.744+05:30  INFO 24040 --- [EGHIMS] [http-nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-27T14:24:55.745+05:30  INFO 24040 --- [EGHIMS] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-27T14:24:55.751+05:30  INFO 24040 --- [EGHIMS] [http-nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2025-10-27T14:24:56.908+05:30  INFO 24040 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Get all organizations request by role: null
+2025-10-27T14:24:56.908+05:30 DEBUG 24040 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.organization.OrganizationService   : Fetching all organizations.
+2025-10-27T14:24:57.091+05:30  INFO 24040 --- [EGHIMS] [http-nio-8083-exec-5] c.g.e.o.OrganizationController           : Total organizations retrieved: 7
+2025-10-27T14:39:49.559+05:30  INFO 17708 --- [EGHIMS] [main] com.genc.eghims.EghimsApplicationTests   : Starting EghimsApplicationTests using Java 21.0.7 with PID 17708 (started by 2442600 in C:\Users\2442600\eclipse-workspace\EGHIMS)
+2025-10-27T14:39:49.560+05:30 DEBUG 17708 --- [EGHIMS] [main] com.genc.eghims.EghimsApplicationTests   : Running with Spring Boot v3.5.6, Spring v6.2.11
+2025-10-27T14:39:49.560+05:30  INFO 17708 --- [EGHIMS] [main] com.genc.eghims.EghimsApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2025-10-27T14:39:51.694+05:30  INFO 17708 --- [EGHIMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-27T14:39:51.772+05:30  INFO 17708 --- [EGHIMS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 65 ms. Found 5 JPA repository interfaces.
+2025-10-27T14:39:52.442+05:30  INFO 17708 --- [EGHIMS] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-10-27T14:39:52.522+05:30  INFO 17708 --- [EGHIMS] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-27T14:39:52.568+05:30  INFO 17708 --- [EGHIMS] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-27T14:39:53.361+05:30  INFO 17708 --- [EGHIMS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-27T14:39:53.444+05:30  INFO 17708 --- [EGHIMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-27T14:39:54.429+05:30  INFO 17708 --- [EGHIMS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ec427
+2025-10-27T14:39:54.435+05:30  INFO 17708 --- [EGHIMS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-27T14:39:54.623+05:30  INFO 17708 --- [EGHIMS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.43
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-27T14:39:56.353+05:30  INFO 17708 --- [EGHIMS] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-27T14:39:56.719+05:30  INFO 17708 --- [EGHIMS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-27T14:39:57.600+05:30  WARN 17708 --- [EGHIMS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-27T14:39:57.644+05:30  INFO 17708 --- [EGHIMS] [main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2025-10-27T14:39:58.172+05:30  WARN 17708 --- [EGHIMS] [main] ion$DefaultTemplateResolverConfiguration : Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false)
+2025-10-27T14:39:58.428+05:30  INFO 17708 --- [EGHIMS] [main] com.genc.eghims.EghimsApplicationTests   : Started EghimsApplicationTests in 9.366 seconds (process running for 12.093)
+2025-10-27T14:40:16.828+05:30  INFO 17708 --- [EGHIMS] [main] c.genc.eghims.employee.EmployeeService   : Attempting login for email: vinay@gmail.com
+2025-10-27T14:40:17.256+05:30 DEBUG 17708 --- [EGHIMS] [main] c.genc.eghims.employee.EmployeeService   : Encoding password for comparison for email: vinay@gmail.com
+2025-10-27T14:40:17.260+05:30  INFO 17708 --- [EGHIMS] [main] c.genc.eghims.employee.EmployeeService   : Employee login successful for ID: 22
+2025-10-27T14:40:17.382+05:30  INFO 17708 --- [EGHIMS] [main] c.genc.eghims.employee.EmployeeService   : Attempting login for email: ayush@gmail.com
+2025-10-27T14:40:17.394+05:30 DEBUG 17708 --- [EGHIMS] [main] c.genc.eghims.employee.EmployeeService   : Encoding password for comparison for email: ayush@gmail.com
+2025-10-27T14:40:17.395+05:30  WARN 17708 --- [EGHIMS] [main] c.genc.eghims.employee.EmployeeService   : Login failed for email: ayush@gmail.com - Invalid credentials or employee not found.
+2025-10-27T14:40:17.417+05:30  INFO 17708 --- [EGHIMS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-27T14:40:17.423+05:30  INFO 17708 --- [EGHIMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-27T14:40:17.435+05:30  INFO 17708 --- [EGHIMS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
